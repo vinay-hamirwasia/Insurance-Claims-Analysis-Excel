@@ -29,4 +29,5 @@ Interactive Excel dashboard analyzing health insurance claim trends and customer
 - Dashboard screenshots
 
 ## Dashboard Preview
-<img width="1361" height="662" alt="Dashboard" src="https://github.com/user-attachments/assets/e1dac850-2cc5-4229-9b41-9222acdfb970" />
+<img width="1122" height="661" alt="Dashboard" src="https://github.com/user-attachments/assets/dc0096bc-decb-4a6f-9050-15e5c14c1d61" />
+
